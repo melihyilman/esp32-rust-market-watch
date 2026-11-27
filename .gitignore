@@ -1,0 +1,17 @@
+# Environment & Secrets (NEVER commit real credentials)
+.env
+.env.*
+!.env.example
+
+# Rust / ESP-IDF Build Artifacts
+/target/
+/.embuild/
+Cargo.lock
+*.bin
+*.elf
+*.map
+
+# macOS & Editor Metadata
+.DS_Store
+.vscode/
+.idea/

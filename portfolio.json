@@ -1,0 +1,36 @@
+{
+  "dashboard": [
+    "NDX",
+    "XAU/USD",
+    "BTC/USD"
+  ],
+  "favorites": [
+    "NVDA",
+    "TSLA",
+    "XAU/USD",
+    "AMZN",
+    "META"
+  ],
+  "stocks": {
+    "NASDAQ": [
+      "NVDA", "AMZN", "TSLA", "PEP", "META",
+      "GOOGL", "SOUN", "SNES", "GTLB", "PACB",
+      "MSFT", "AAPL", "PLTR", "SOFI", "SMCI"
+    ],
+    "NYSE": [
+      "C", "BAC", "MMM", "F", "GM",
+      "NU", "S", "DNA", "BRKa", "DVN"
+    ],
+    "OTC": ["CYXTQ", "SECOY", "BINI"],
+    "BIST": ["THYAO"],
+    "HKEX": ["1328", "0981"],
+    "SSE": ["688256"]
+  },
+  "crypto": [
+    "BTC/USD", "ETH/USD", "AVAX/USD",
+    "XRP/USD", "SOL/USD"
+  ],
+  "forex": ["USD/TRY", "EUR/TRY"],
+  "indices": ["NDX", "VIX"],
+  "commodities": ["XAU/USD"]
+}
